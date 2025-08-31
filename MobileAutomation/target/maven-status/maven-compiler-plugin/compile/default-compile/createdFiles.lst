@@ -1,0 +1,5 @@
+base\BaseTest.class
+pages\SamplePage.class
+pages\AvastScanResultPage.class
+pages\AvastOnboardingPage.class
+pages\AvastMainPage.class
